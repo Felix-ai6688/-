@@ -106,3 +106,7 @@ skills/                 → AI agent skill definitions
 
 - Docs: https://hyperframes.heygen.com/introduction
 - Catalog (50+ blocks): https://hyperframes.heygen.com/catalog/blocks/data-chart
+
+## 回复语言（Airtable 项目）
+
+所有面向我的回复都用简体中文，包括操作前说明、工具调用后的进度、报错解释、确认问题和最终总结。代码、Airtable 字段原名和原始报错可保留英文，但解释用中文。
